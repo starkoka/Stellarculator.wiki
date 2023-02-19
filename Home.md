@@ -1,12 +1,15 @@
 # StellarculatorのWikiへようこそ！
 このwikiは、Stellarculatorの仕様書となっています。
 
-# 目次
+# 主なページ
+ - [プログラムの全体構成](https://github.com/starkoka/Stellarculator/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%81%AE%E5%85%A8%E4%BD%93%E6%A7%8B%E6%88%90)
 
-
-# このプログラムについて
+# このプログラムの使い方
 このプログラムは、2bit全加減算機をラズベリーパイに接続して、それを用いて計算させるプログラムです。
 詳しい使い方は[README](https://github.com/starkoka/Stellarculator/blob/main/README.md)を確認してください。
+
+# 開発者向けメモ
+- main.py6行目で宣言されているCHANGE_EI変数を0にすると開発用の内蔵モードになり、加減算機に接続しなくてもほぼすべての機能を使えるようになります。
 
 # ライセンス
 MIT License
