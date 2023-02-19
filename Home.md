@@ -7,7 +7,7 @@
  - [Raspberry Piとの入出力](https://github.com/starkoka/Stellarculator/wiki/Raspberry-Pi%E3%81%A8%E3%81%AE%E5%85%A5%E5%87%BA%E5%8A%9B)
 
 # このプログラムの使い方
-このプログラムは、2bit全加減算機をラズベリーパイに接続して、それを用いて計算させるプログラムです。
+このプログラムは、2bit全加減算機をRaspberry Piに接続して、それを用いて計算させるプログラムです。
 詳しい使い方は[README](https://github.com/starkoka/Stellarculator/blob/main/README.md)や、wikiの各ページを確認してください。
 
 # 開発者向けメモ
