@@ -5,7 +5,8 @@
 
 
 # このプログラムについて
-このプログラムは、2bit全加減算機をラズベリーパイに接続して、それを用いて計算させるプログラムです。詳しくは[README](https://github.com/starkoka/Stellarculator/blob/main/README.md)を確認してください。
+このプログラムは、2bit全加減算機をラズベリーパイに接続して、それを用いて計算させるプログラムです。
+詳しい使い方は[README](https://github.com/starkoka/Stellarculator/blob/main/README.md)を確認してください。
 
 # ライセンス
 MIT License
