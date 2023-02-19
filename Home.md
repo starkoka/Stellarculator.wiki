@@ -8,7 +8,7 @@
 
 # このプログラムの使い方
 このプログラムは、2bit全加減算機をラズベリーパイに接続して、それを用いて計算させるプログラムです。
-詳しい使い方は[README](https://github.com/starkoka/Stellarculator/blob/main/README.md)を確認してください。
+詳しい使い方は[README](https://github.com/starkoka/Stellarculator/blob/main/README.md)や、wikiの各ページを確認してください。
 
 # 開発者向けメモ
 - main.py6行目で宣言されているCHANGE_EI変数を0にすると開発用の内蔵モードになり、加減算機に接続しなくてもほぼすべての機能を使えるようになります。
